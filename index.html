@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -9,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
 :root{--bg:#f8f7fc;--surface:#fff;--surface2:#f0edf8;--text:#201a2d;--muted:#777184;--purple:#8357d9;--purple2:#a58ae8;--border:#e8e3f0;--shadow:0 18px 60px rgba(70,44,105,.08)}
 body.dark{--bg:#111016;--surface:#1b1922;--surface2:#272330;--text:#f5f1fc;--muted:#b2aabd;--purple:#b398ff;--purple2:#8e6bdb;--border:#383141;--shadow:0 18px 60px rgba(0,0,0,.2)}
@@ -142,6 +144,7 @@ section{padding:58px 0}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
+
 <body>
 <header class="topbar">
   <div class="container nav">
@@ -176,7 +179,7 @@ section{padding:58px 0}
         <a class="btn btn-outline" href="#contact" data-i18n="talkToUs">ناقشنا فكرتك ↗</a>
       </div>
       <div class="stats">
-        <div class="stat"><strong>05</strong><span data-i18n="statProjects">مشاريع في المعرض</span></div>
+        <div class="stat"><strong>06</strong><span data-i18n="statProjects">مشاريع في المعرض</span></div>
         <div class="stat"><strong>02</strong><span data-i18n="statLanguages">لغتان للواجهة</span></div>
         <div class="stat"><strong>01</strong><span data-i18n="statFocus">هدف: تجربة أفضل</span></div>
       </div>
@@ -202,6 +205,7 @@ section{padding:58px 0}
 
     <div class="project-grid">
 
+      <!-- PROJECT 01: NOIRE -->
       <article class="project-card">
         <div class="project-cover" style="--cover-a:#17151c;--cover-b:#4b414b">
           <span class="cover-mark">01 / STORE</span>
@@ -215,6 +219,7 @@ section{padding:58px 0}
         </div>
       </article>
 
+      <!-- PROJECT 02: CASA FORM -->
       <article class="project-card">
         <div class="project-cover" style="--cover-a:#b6a58d;--cover-b:#5f584e">
           <span class="cover-mark">02 / LIVING</span>
@@ -228,6 +233,7 @@ section{padding:58px 0}
         </div>
       </article>
 
+      <!-- PROJECT 03: VELORA -->
       <article class="project-card">
         <div class="project-cover" style="--cover-a:#a66b80;--cover-b:#4d293e">
           <span class="cover-mark">03 / BEAUTY</span>
@@ -241,6 +247,7 @@ section{padding:58px 0}
         </div>
       </article>
 
+      <!-- PROJECT 04: AURELIA -->
       <article class="project-card">
         <div class="project-cover" style="--cover-a:#b9a17d;--cover-b:#514435">
           <span class="cover-mark">04 / HOSPITALITY</span>
@@ -254,6 +261,7 @@ section{padding:58px 0}
         </div>
       </article>
 
+      <!-- PROJECT 05: NEXORA -->
       <article class="project-card">
         <div class="project-cover" style="--cover-a:#7860bd;--cover-b:#26203d">
           <span class="cover-mark">05 / ANALYTICS</span>
@@ -264,6 +272,22 @@ section{padding:58px 0}
           <p data-i18n="nexoraDesc">لوحة تحكم للأعمال تعرض مؤشرات وبيانات تجريبية ضمن واجهة منظمة تدعم العربية والإنجليزية.</p>
           <div class="tags"><span class="tag" data-i18n="tagDashboard">لوحة تحكم</span><span class="tag">Analytics UI</span><span class="tag">RTL / LTR</span></div>
           <a class="project-link" href="https://qamara931.github.io/nexora-dashboard/" target="_blank" rel="noopener noreferrer"><span data-i18n="openDemo">معاينة المشروع</span><span>↗</span></a>
+        </div>
+      </article>
+
+      <!-- PROJECT 06: VOLTIX -->
+      <article class="project-card">
+        <div class="project-cover" style="--cover-a:#142c3c;--cover-b:#087e9b">
+          <span class="cover-mark">06 / ELECTRONICS</span>
+          <div class="cover-word">VOLTIX<small>POWER YOUR WORLD</small></div>
+        </div>
+        <div class="project-content">
+          <div class="project-top"><h3>VOLTIX</h3><span class="project-number">06</span></div>
+          <p data-i18n="voltixDesc">متجر إلكتروني متخصص في الإلكترونيات والأجهزة التقنية، بتجربة تسوق عصرية.</p>
+          <div class="tags"><span class="tag" data-i18n="tagElectronics">إلكترونيات</span><span class="tag">E-commerce</span><span class="tag">Responsive</span></div>
+          <a class="project-link" href="https://qamara931.github.io/voltix-electronics-store/" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="openDemo">معاينة المشروع</span><span>↗</span>
+          </a>
         </div>
       </article>
 
@@ -335,7 +359,8 @@ casaDesc:"واجهة متجر للأثاث والديكور، بتصميم تح�
 veloraDesc:"متجر تجريبي للجمال والعناية بالبشرة، يجمع بين عرض المنتجات وهوية بصرية ناعمة.",
 aureliaDesc:"موقع فندق بوتيكي يركز على الأجواء والصور وتقديم تجربة حجز واستكشاف واضحة.",
 nexoraDesc:"لوحة تحكم للأعمال تعرض مؤشرات وبيانات تجريبية ضمن واجهة منظمة تدعم العربية والإنجليزية.",
-tagStore:"متجر إلكتروني",tagHome:"أثاث وديكور",tagBeauty:"الجمال والعناية",tagHotel:"ضيافة وفنادق",tagDashboard:"لوحة تحكم",openDemo:"معاينة المشروع",
+voltixDesc:"متجر إلكتروني متخصص في الإلكترونيات والأجهزة التقنية، بتجربة تسوق عصرية.",
+tagStore:"متجر إلكتروني",tagHome:"أثاث وديكور",tagBeauty:"الجمال والعناية",tagHotel:"ضيافة وفنادق",tagDashboard:"لوحة تحكم",tagElectronics:"إلكترونيات",openDemo:"معاينة المشروع",
 servicesKicker:"ما الذي نقدّمه؟",servicesTitle:"حلول رقمية مصممة لهدفك",
 servicesIntro:"نبدأ بفهم احتياج المشروع، ثم نختار الحل المناسب بدلًا من إضافة ميزات لا تخدم المستخدم.",
 serviceWeb:"مواقع تعريفية",
@@ -358,6 +383,7 @@ contactText:"أرسلي تفاصيل فكرتك أو نوع الموقع الذ�
 contactButton:"تواصل عبر إنستغرام",
 footerText:"تصميم وتطوير رقمي باهتمام بالتفاصيل."
 },
+
 en:{
 navHome:"Home",navProjects:"Projects",navServices:"Services",navProcess:"Our Process",navContact:"Contact",startProject:"Start a project ↗",
 eyebrow:"Independent digital studio",
@@ -374,7 +400,8 @@ casaDesc:"A furniture and home decor storefront with a calm editorial layout tha
 veloraDesc:"A beauty and skincare store concept pairing product presentation with a soft visual identity.",
 aureliaDesc:"A boutique hotel website focused on atmosphere, imagery, and a clear discovery experience.",
 nexoraDesc:"A business dashboard concept presenting sample metrics and data in an organized bilingual interface.",
-tagStore:"Online store",tagHome:"Furniture & decor",tagBeauty:"Beauty & skincare",tagHotel:"Hospitality",tagDashboard:"Dashboard",openDemo:"View live demo",
+voltixDesc:"An online electronics store featuring tech products and a modern shopping experience.",
+tagStore:"Online store",tagHome:"Furniture & decor",tagBeauty:"Beauty & skincare",tagHotel:"Hospitality",tagDashboard:"Dashboard",tagElectronics:"Electronics",openDemo:"View live demo",
 servicesKicker:"What we do",servicesTitle:"Digital solutions built around your goals",
 servicesIntro:"We start by understanding the project, then choose useful features instead of adding complexity for its own sake.",
 serviceWeb:"Business websites",
@@ -462,3 +489,4 @@ document.getElementById("year").textContent=new Date().getFullYear();
 </script>
 </body>
 </html>
+```
