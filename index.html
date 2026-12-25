@@ -12,16 +12,132 @@
 <style>
 :root{--bg:#f8f7fc;--surface:#fff;--surface2:#f0edf8;--text:#201a2d;--muted:#777184;--purple:#8357d9;--purple2:#a58ae8;--border:#e8e3f0;--shadow:0 18px 60px rgba(70,44,105,.08)}
 body.dark{--bg:#111016;--surface:#1b1922;--surface2:#272330;--text:#f5f1fc;--muted:#b2aabd;--purple:#b398ff;--purple2:#8e6bdb;--border:#383141;--shadow:0 18px 60px rgba(0,0,0,.2)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:"Cairo",sans-serif;line-height:1.8;transition:background .25s,color .25s}body.en{font-family:"Inter",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid var(--purple);outline-offset:4px}.container{width:min(1120px,90%);margin-inline:auto}
-.topbar{position:sticky;top:0;z-index:20;background:var(--bg);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;flex-shrink:0}.brand-mark{width:43px;height:43px;border-radius:15px;display:grid;place-items:center;color:white;font-size:25px;background:linear-gradient(145deg,#b9a3f4,#7548c9);box-shadow:0 7px 22px #8357d933}.brand-name{line-height:1.25;font-size:16px;letter-spacing:.5px}.brand-name small{display:block;color:var(--muted);font-size:10px;font-weight:500;letter-spacing:2px}.nav-links{display:flex;align-items:center;gap:22px;font-size:13px;color:var(--muted)}.nav-links a:hover{color:var(--purple)}.actions{display:flex;align-items:center;gap:8px}.icon-btn{width:39px;height:39px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:12px;display:grid;place-items:center}.icon-btn:hover{border-color:var(--purple)}.menu-toggle{display:none}.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:11px 20px;border-radius:13px;border:1px solid transparent;font-weight:700;font-size:13px;transition:.2s}.btn-primary{background:var(--purple);color:white}.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn-outline{border-color:var(--border);background:var(--surface)}.btn-outline:hover{border-color:var(--purple)}
-.hero{padding:88px 0 75px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:430px;height:430px;border-radius:50%;background:var(--purple);opacity:.07;filter:blur(90px);top:-170px;inset-inline-end:-100px;pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px}.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:6px 13px;border:1px solid var(--border);border-radius:50px;background:var(--surface);color:var(--purple);font-size:12px;font-weight:700}.dot{width:7px;height:7px;border-radius:50%;background:var(--purple)}h1{font-size:clamp(36px,5vw,60px);line-height:1.3;letter-spacing:-1.5px;margin:22px 0}.gradient-text{color:var(--purple)}.hero p{color:var(--muted);font-size:16px;max-width:550px;line-height:2.1}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-art{position:relative;min-height:350px;display:grid;place-items:center}.orbit{width:290px;height:290px;border-radius:50%;border:1px solid var(--border);position:absolute}.orbit.two{width:350px;height:350px;border-style:dashed;opacity:.8}.moon-card{position:relative;width:230px;height:255px;background:linear-gradient(145deg,var(--surface),var(--surface2));border:1px solid var(--border);border-radius:35px;box-shadow:var(--shadow);display:grid;place-items:center;transform:rotate(-4deg)}.moon-symbol{font-size:112px;line-height:1;color:var(--purple);text-shadow:0 12px 35px #8357d955}.float-chip{position:absolute;background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow);padding:11px 15px;border-radius:14px;font-size:12px;font-weight:700}.chip-one{top:34px;inset-inline-start:0}.chip-two{bottom:30px;inset-inline-end:0}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}.stat{padding:15px;border:1px solid var(--border);border-radius:16px;background:var(--surface)}.stat strong{display:block;color:var(--purple);font-size:22px}.stat span{font-size:12px;color:var(--muted)}
-section{padding:76px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:30px}.section-kicker{color:var(--purple);font-size:12px;font-weight:800;letter-spacing:1px}.section-head h2{font-size:clamp(27px,3.5vw,40px);margin:7px 0 0;line-height:1.4}.section-head p{max-width:470px;color:var(--muted);font-size:14px;margin:0}.projects{background:var(--surface2)}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.project-card{background:var(--surface);border:1px solid var(--border);border-radius:22px;overflow:hidden;transition:transform .22s,border-color .22s,box-shadow .22s;min-width:0}.project-card:hover{transform:translateY(-5px);border-color:var(--purple2);box-shadow:var(--shadow)}.project-cover{height:210px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:24px;background:linear-gradient(135deg,var(--cover-a),var(--cover-b));color:#fff}.project-cover:before,.project-cover:after{content:"";position:absolute;border:1px solid #ffffff55;border-radius:50%;width:210px;height:210px}.project-cover:after{width:290px;height:290px}.cover-word{z-index:1;text-align:center;font-size:clamp(25px,4vw,43px);font-weight:800;letter-spacing:2px;text-shadow:0 8px 25px #0002}.cover-word small{display:block;font-size:10px;letter-spacing:4px;font-weight:500;margin-top:8px}.cover-mark{position:absolute;z-index:1;inset-inline-end:20px;top:17px;border:1px solid #ffffff66;background:#ffffff20;border-radius:50px;padding:5px 10px;font-size:10px}.project-content{padding:22px}.project-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.project-top h3{font-size:21px;margin:0}.project-number{color:var(--purple);font-size:12px;font-weight:800}.project-content p{color:var(--muted);font-size:13px;line-height:2;margin:10px 0 16px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:19px}.tag{font-size:10px;padding:4px 9px;border-radius:30px;background:var(--surface2);color:var(--muted)}.project-link{display:inline-flex;align-items:center;gap:8px;color:var(--purple);font-weight:800;font-size:12px}.project-link:hover{gap:13px}.project-link span{font-size:17px}
-.services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.service-card{padding:24px;border:1px solid var(--border);background:var(--surface);border-radius:19px}.service-icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--surface2);color:var(--purple);font-size:22px}.service-card h3{font-size:17px;margin:16px 0 8px}.service-card p{font-size:13px;color:var(--muted);margin:0;line-height:2}
-.process{background:var(--surface2)}.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.process-item{padding:22px;border:1px solid var(--border);border-radius:18px;background:var(--surface)}.process-item b{font-size:12px;color:var(--purple);letter-spacing:1px}.process-item h3{font-size:16px;margin:7px 0}.process-item p{font-size:13px;color:var(--muted);margin:0}
-.contact-box{padding:clamp(25px,5vw,50px);border-radius:28px;background:linear-gradient(135deg,#8357d9,#5d3aa8);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:28px;overflow:hidden;position:relative}.contact-box:after{content:"☾";position:absolute;font-size:200px;line-height:1;color:#ffffff0c;inset-inline-end:30%;top:-40px;pointer-events:none}.contact-box h2{font-size:clamp(26px,4vw,38px);margin:0 0 8px;line-height:1.4}.contact-box p{margin:0;color:#eee5ff;font-size:14px;max-width:580px}.contact-box .btn{position:relative;z-index:1;background:white;color:#5d3aa8;flex-shrink:0}.footer{padding:28px 0;border-top:1px solid var(--border)}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;color:var(--muted);font-size:12px}.footer-brand{font-weight:800;color:var(--text)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Cairo",sans-serif;line-height:1.8;transition:background .25s,color .25s}
+body.en{font-family:"Inter",sans-serif}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--purple);outline-offset:4px}
+.container{width:min(1120px,90%);margin-inline:auto}
+.topbar{position:sticky;top:0;z-index:20;background:var(--bg);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
+.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;flex-shrink:0}
+.brand-mark{width:43px;height:43px;border-radius:15px;display:grid;place-items:center;color:white;font-size:25px;background:linear-gradient(145deg,#b9a3f4,#7548c9);box-shadow:0 7px 22px #8357d933}
+.brand-name{line-height:1.25;font-size:16px;letter-spacing:.5px}
+.brand-name small{display:block;color:var(--muted);font-size:10px;font-weight:500;letter-spacing:2px}
+.nav-links{display:flex;align-items:center;gap:22px;font-size:13px;color:var(--muted)}
+.nav-links a:hover{color:var(--purple)}
+.actions{display:flex;align-items:center;gap:8px}
+.icon-btn{width:39px;height:39px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:12px;display:grid;place-items:center}
+.icon-btn:hover{border-color:var(--purple)}
+.menu-toggle{display:none}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:11px 20px;border-radius:13px;border:1px solid transparent;font-weight:700;font-size:13px;transition:.2s}
+.btn-primary{background:var(--purple);color:white}
+.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn-outline{border-color:var(--border);background:var(--surface)}
+.btn-outline:hover{border-color:var(--purple)}
+.hero{padding:88px 0 75px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:430px;height:430px;border-radius:50%;background:var(--purple);opacity:.07;filter:blur(90px);top:-170px;inset-inline-end:-100px;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:6px 13px;border:1px solid var(--border);border-radius:50px;background:var(--surface);color:var(--purple);font-size:12px;font-weight:700}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--purple)}
+h1{font-size:clamp(36px,5vw,60px);line-height:1.3;letter-spacing:-1.5px;margin:22px 0}
+.gradient-text{color:var(--purple)}
+.hero p{color:var(--muted);font-size:16px;max-width:550px;line-height:2.1}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-art{position:relative;min-height:350px;display:grid;place-items:center}
+.orbit{width:290px;height:290px;border-radius:50%;border:1px solid var(--border);position:absolute}
+.orbit.two{width:350px;height:350px;border-style:dashed;opacity:.8}
+.moon-card{position:relative;width:230px;height:255px;background:linear-gradient(145deg,var(--surface),var(--surface2));border:1px solid var(--border);border-radius:35px;box-shadow:var(--shadow);display:grid;place-items:center;transform:rotate(-4deg)}
+.moon-symbol{font-size:112px;line-height:1;color:var(--purple);text-shadow:0 12px 35px #8357d955}
+.float-chip{position:absolute;background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow);padding:11px 15px;border-radius:14px;font-size:12px;font-weight:700}
+.chip-one{top:34px;inset-inline-start:0}
+.chip-two{bottom:30px;inset-inline-end:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.stat{padding:15px;border:1px solid var(--border);border-radius:16px;background:var(--surface)}
+.stat strong{display:block;color:var(--purple);font-size:22px}
+.stat span{font-size:12px;color:var(--muted)}
+section{padding:76px 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:30px}
+.section-kicker{color:var(--purple);font-size:12px;font-weight:800;letter-spacing:1px}
+.section-head h2{font-size:clamp(27px,3.5vw,40px);margin:7px 0 0;line-height:1.4}
+.section-head p{max-width:470px;color:var(--muted);font-size:14px;margin:0}
+.projects{background:var(--surface2)}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.project-card{background:var(--surface);border:1px solid var(--border);border-radius:22px;overflow:hidden;transition:transform .22s,border-color .22s,box-shadow .22s;min-width:0}
+.project-card:hover{transform:translateY(-5px);border-color:var(--purple2);box-shadow:var(--shadow)}
+.project-cover{height:210px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:24px;background:linear-gradient(135deg,var(--cover-a),var(--cover-b));color:#fff}
+.project-cover:before,.project-cover:after{content:"";position:absolute;border:1px solid #ffffff55;border-radius:50%;width:210px;height:210px}
+.project-cover:after{width:290px;height:290px}
+.cover-word{z-index:1;text-align:center;font-size:clamp(25px,4vw,43px);font-weight:800;letter-spacing:2px;text-shadow:0 8px 25px #0002}
+.cover-word small{display:block;font-size:10px;letter-spacing:4px;font-weight:500;margin-top:8px}
+.cover-mark{position:absolute;z-index:1;inset-inline-end:20px;top:17px;border:1px solid #ffffff66;background:#ffffff20;border-radius:50px;padding:5px 10px;font-size:10px}
+.project-content{padding:22px}
+.project-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.project-top h3{font-size:21px;margin:0}
+.project-number{color:var(--purple);font-size:12px;font-weight:800}
+.project-content p{color:var(--muted);font-size:13px;line-height:2;margin:10px 0 16px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:19px}
+.tag{font-size:10px;padding:4px 9px;border-radius:30px;background:var(--surface2);color:var(--muted)}
+.project-link{display:inline-flex;align-items:center;gap:8px;color:var(--purple);font-weight:800;font-size:12px}
+.project-link:hover{gap:13px}
+.project-link span{font-size:17px}
+.services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.service-card{padding:24px;border:1px solid var(--border);background:var(--surface);border-radius:19px}
+.service-icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--surface2);color:var(--purple);font-size:22px}
+.service-card h3{font-size:17px;margin:16px 0 8px}
+.service-card p{font-size:13px;color:var(--muted);margin:0;line-height:2}
+.process{background:var(--surface2)}
+.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.process-item{padding:22px;border:1px solid var(--border);border-radius:18px;background:var(--surface)}
+.process-item b{font-size:12px;color:var(--purple);letter-spacing:1px}
+.process-item h3{font-size:16px;margin:7px 0}
+.process-item p{font-size:13px;color:var(--muted);margin:0}
+.contact-box{padding:clamp(25px,5vw,50px);border-radius:28px;background:linear-gradient(135deg,#8357d9,#5d3aa8);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:28px;overflow:hidden;position:relative}
+.contact-box:after{content:"☾";position:absolute;font-size:200px;line-height:1;color:#ffffff0c;inset-inline-end:30%;top:-40px;pointer-events:none}
+.contact-box h2{font-size:clamp(26px,4vw,38px);margin:0 0 8px;line-height:1.4}
+.contact-box p{margin:0;color:#eee5ff;font-size:14px;max-width:580px}
+.contact-box .btn{position:relative;z-index:1;background:white;color:#5d3aa8;flex-shrink:0}
+.footer{padding:28px 0;border-top:1px solid var(--border)}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;color:var(--muted);font-size:12px}
+.footer-brand{font-weight:800;color:var(--text)}
 @media(max-width:900px){.nav-links{gap:13px}.hero-grid{gap:25px}.hero-art{transform:scale(.9)}.project-cover{height:190px}}
-@media(max-width:720px){.nav{min-height:66px;flex-wrap:wrap}.menu-toggle{display:grid}.nav-links{display:none;order:3;flex-basis:100%;width:100%;padding:8px 0 17px;align-items:stretch;gap:4px}.nav-links.open{display:flex;flex-direction:column}.nav-links a{padding:10px 12px;border-radius:10px;background:var(--surface);border:1px solid var(--border)}.actions{margin-inline-start:auto}.nav .btn-contact{display:none}.hero{padding:58px 0 50px}.hero-grid{grid-template-columns:1fr;gap:16px}.hero-copy{text-align:center}.hero p{margin-inline:auto;font-size:14px}.hero-buttons{justify-content:center}.hero-art{min-height:290px;transform:scale(.82);margin:-10px 0}.orbit{width:250px;height:250px}.orbit.two{width:300px;height:300px}.moon-card{width:205px;height:225px}.moon-symbol{font-size:95px}.chip-one{inset-inline-start:2%}.chip-two{inset-inline-end:2%}.stats{gap:8px}.stat{padding:11px 7px}.stat strong{font-size:19px}.stat span{font-size:10px}.section-head{display:block}.section-head p{margin-top:12px}.project-grid,.services-grid,.process-grid{grid-template-columns:1fr}.project-cover{height:200px}.project-content{padding:19px}.contact-box{align-items:flex-start;flex-direction:column}.contact-box .btn{width:100%}.footer-inner{flex-direction:column;text-align:center}.section-head h2{font-size:29px}section{padding:58px 0}}
+@media(max-width:720px){
+.nav{min-height:66px;flex-wrap:wrap}
+.menu-toggle{display:grid}
+.nav-links{display:none;order:3;flex-basis:100%;width:100%;padding:8px 0 17px;align-items:stretch;gap:4px}
+.nav-links.open{display:flex;flex-direction:column}
+.nav-links a{padding:10px 12px;border-radius:10px;background:var(--surface);border:1px solid var(--border)}
+.actions{margin-inline-start:auto}
+.nav .btn-contact{display:none}
+.hero{padding:58px 0 50px}
+.hero-grid{grid-template-columns:1fr;gap:16px}
+.hero-copy{text-align:center}
+.hero p{margin-inline:auto;font-size:14px}
+.hero-buttons{justify-content:center}
+.hero-art{min-height:290px;transform:scale(.82);margin:-10px 0}
+.orbit{width:250px;height:250px}
+.orbit.two{width:300px;height:300px}
+.moon-card{width:205px;height:225px}
+.moon-symbol{font-size:95px}
+.chip-one{inset-inline-start:2%}
+.chip-two{inset-inline-end:2%}
+.stats{gap:8px}
+.stat{padding:11px 7px}
+.stat strong{font-size:19px}
+.stat span{font-size:10px}
+.section-head{display:block}
+.section-head p{margin-top:12px}
+.project-grid,.services-grid,.process-grid{grid-template-columns:1fr}
+.project-cover{height:200px}
+.project-content{padding:19px}
+.contact-box{align-items:flex-start;flex-direction:column}
+.contact-box .btn{width:100%}
+.footer-inner{flex-direction:column;text-align:center}
+.section-head h2{font-size:29px}
+section{padding:58px 0}
+}
 @media(min-width:721px) and (max-width:820px){.nav-links{gap:9px;font-size:11px}.brand-name{font-size:14px}.brand-mark{width:38px;height:38px}.icon-btn{width:35px;height:35px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 </style>
@@ -33,7 +149,11 @@ section{padding:76px 0}.section-head{display:flex;align-items:end;justify-conten
       <span class="brand-mark">☾</span><span class="brand-name">QAMRA DIGITAL<small>DESIGN · DEVELOP · DELIVER</small></span>
     </a>
     <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-      <a href="#home" data-i18n="navHome">الرئيسية</a><a href="#projects" data-i18n="navProjects">المشاريع</a><a href="#services" data-i18n="navServices">الخدمات</a><a href="#process" data-i18n="navProcess">آلية العمل</a><a href="#contact" data-i18n="navContact">تواصل</a>
+      <a href="#home" data-i18n="navHome">الرئيسية</a>
+      <a href="#projects" data-i18n="navProjects">المشاريع</a>
+      <a href="#services" data-i18n="navServices">الخدمات</a>
+      <a href="#process" data-i18n="navProcess">آلية العمل</a>
+      <a href="#contact" data-i18n="navContact">تواصل</a>
     </nav>
     <div class="actions">
       <button class="icon-btn" id="langBtn" aria-label="Switch language">EN</button>
@@ -43,6 +163,7 @@ section{padding:76px 0}.section-head{display:flex;align-items:end;justify-conten
     </div>
   </div>
 </header>
+
 <main>
 <section class="hero" id="home">
   <div class="container hero-grid">
@@ -50,7 +171,10 @@ section{padding:76px 0}.section-head{display:flex;align-items:end;justify-conten
       <span class="eyebrow"><span class="dot"></span><span data-i18n="eyebrow">استوديو رقمي مستقل</span></span>
       <h1 data-i18n="heroTitle">نحوّل أفكارك إلى <span class="gradient-text">تجارب رقمية</span> تستحق أن تُرى.</h1>
       <p data-i18n="heroText">نصمم ونطوّر مواقع ومتاجر إلكترونية ولوحات تحكم تجمع بين الشكل المدروس، وسهولة الاستخدام، وتجربة تعمل على الهاتف والكمبيوتر.</p>
-      <div class="hero-buttons"><a class="btn btn-primary" href="#projects" data-i18n="viewWork">استكشف أعمالنا ↓</a><a class="btn btn-outline" href="#contact" data-i18n="talkToUs">ناقشنا فكرتك ↗</a></div>
+      <div class="hero-buttons">
+        <a class="btn btn-primary" href="#projects" data-i18n="viewWork">استكشف أعمالنا ↓</a>
+        <a class="btn btn-outline" href="#contact" data-i18n="talkToUs">ناقشنا فكرتك ↗</a>
+      </div>
       <div class="stats">
         <div class="stat"><strong>05</strong><span data-i18n="statProjects">مشاريع في المعرض</span></div>
         <div class="stat"><strong>02</strong><span data-i18n="statLanguages">لغتان للواجهة</span></div>
@@ -60,42 +184,99 @@ section{padding:76px 0}.section-head{display:flex;align-items:end;justify-conten
     <div class="hero-art" aria-label="QAMRA DIGITAL brand artwork">
       <div class="orbit"></div><div class="orbit two"></div>
       <div class="moon-card"><div class="moon-symbol">☾</div></div>
-      <div class="float-chip chip-one" data-i18n="chipOne">تصميم مدروس ✦</div><div class="float-chip chip-two" data-i18n="chipTwo">تطوير مرن · سريع</div>
+      <div class="float-chip chip-one" data-i18n="chipOne">تصميم مدروس ✦</div>
+      <div class="float-chip chip-two" data-i18n="chipTwo">تطوير مرن · سريع</div>
     </div>
   </div>
 </section>
 
 <section class="projects" id="projects">
   <div class="container">
-    <div class="section-head"><div><span class="section-kicker" data-i18n="portfolioKicker">مختارات من أعمالنا</span><h2 data-i18n="portfolioTitle">مشاريع تحوّل الفكرة إلى تجربة</h2></div><p data-i18n="portfolioIntro">نماذج عملية لمجالات مختلفة، صُممت لتوضيح أسلوبنا في بناء الواجهات وتجارب الاستخدام. افتح كل مشروع لمعاينة نسخته التجريبية.</p></div>
+    <div class="section-head">
+      <div>
+        <span class="section-kicker" data-i18n="portfolioKicker">مختارات من أعمالنا</span>
+        <h2 data-i18n="portfolioTitle">مشاريع تحوّل الفكرة إلى تجربة</h2>
+      </div>
+      <p data-i18n="portfolioIntro">نماذج عملية لمجالات مختلفة، صُممت لتوضيح أسلوبنا في بناء الواجهات وتجارب الاستخدام. افتح كل مشروع لمعاينة نسخته التجريبية.</p>
+    </div>
+
     <div class="project-grid">
+
       <article class="project-card">
-        <div class="project-cover" style="--cover-a:#17151c;--cover-b:#4b414b"><span class="cover-mark">01 / STORE</span><div class="cover-word">NOIRÉ<small>LESS, BUT BETTER</small></div></div>
-        <div class="project-content"><div class="project-top"><h3>NOIRÉ</h3><span class="project-number">01</span></div><p data-i18n="noireDesc">متجر إلكتروني بطابع أنيق، مع تجربة تصفح المنتجات وسلة مشتريات وتدفق طلبات تجريبي.</p><div class="tags"><span class="tag" data-i18n="tagStore">متجر إلكتروني</span><span class="tag">Supabase</span><span class="tag">Responsive</span></div><a class="project-link" href="https://sparkly-macaron-82a093.netlify.app/" target="_blank" rel="noopener noreferrer"><span data-i18n="openDemo">معاينة المشروع</span><span>↗</span></a></div>
+        <div class="project-cover" style="--cover-a:#17151c;--cover-b:#4b414b">
+          <span class="cover-mark">01 / STORE</span>
+          <div class="cover-word">NOIRÉ<small>LESS, BUT BETTER</small></div>
+        </div>
+        <div class="project-content">
+          <div class="project-top"><h3>NOIRÉ</h3><span class="project-number">01</span></div>
+          <p data-i18n="noireDesc">متجر إلكتروني بطابع أنيق، مع تجربة تصفح المنتجات وسلة مشتريات وتدفق طلبات تجريبي.</p>
+          <div class="tags"><span class="tag" data-i18n="tagStore">متجر إلكتروني</span><span class="tag">Supabase</span><span class="tag">Responsive</span></div>
+          <a class="project-link" href="https://qamara931.github.io/noire-store/" target="_blank" rel="noopener noreferrer"><span data-i18n="openDemo">معاينة المشروع</span><span>↗</span></a>
+        </div>
       </article>
+
       <article class="project-card">
-        <div class="project-cover" style="--cover-a:#b6a58d;--cover-b:#5f584e"><span class="cover-mark">02 / LIVING</span><div class="cover-word">CASA FORM<small>LIVE WITH INTENTION</small></div></div>
-        <div class="project-content"><div class="project-top"><h3>CASA FORM</h3><span class="project-number">02</span></div><p data-i18n="casaDesc">واجهة متجر للأثاث والديكور، بتصميم تحريري هادئ يبرز المنتجات ويمنحها مساحة للتنفس.</p><div class="tags"><span class="tag" data-i18n="tagHome">أثاث وديكور</span><span class="tag">E-commerce</span><span class="tag">RTL / LTR</span></div><a class="project-link" href="https://casa-form-store.netlify.app/" target="_blank" rel="noopener noreferrer"><span data-i18n="openDemo">معاينة المشروع</span><span>↗</span></a></div>
+        <div class="project-cover" style="--cover-a:#b6a58d;--cover-b:#5f584e">
+          <span class="cover-mark">02 / LIVING</span>
+          <div class="cover-word">CASA FORM<small>LIVE WITH INTENTION</small></div>
+        </div>
+        <div class="project-content">
+          <div class="project-top"><h3>CASA FORM</h3><span class="project-number">02</span></div>
+          <p data-i18n="casaDesc">واجهة متجر للأثاث والديكور، بتصميم تحريري هادئ يبرز المنتجات ويمنحها مساحة للتنفس.</p>
+          <div class="tags"><span class="tag" data-i18n="tagHome">أثاث وديكور</span><span class="tag">E-commerce</span><span class="tag">RTL / LTR</span></div>
+          <a class="project-link" href="https://qamara931.github.io/casa-form/" target="_blank" rel="noopener noreferrer"><span data-i18n="openDemo">معاينة المشروع</span><span>↗</span></a>
+        </div>
       </article>
+
       <article class="project-card">
-        <div class="project-cover" style="--cover-a:#a66b80;--cover-b:#4d293e"><span class="cover-mark">03 / BEAUTY</span><div class="cover-word">VELORA<small>YOUR DAILY RITUAL</small></div></div>
-        <div class="project-content"><div class="project-top"><h3>VELORA</h3><span class="project-number">03</span></div><p data-i18n="veloraDesc">متجر تجريبي للجمال والعناية بالبشرة، يجمع بين عرض المنتجات وهوية بصرية ناعمة.</p><div class="tags"><span class="tag" data-i18n="tagBeauty">الجمال والعناية</span><span class="tag">Product UI</span><span class="tag">Responsive</span></div><a class="project-link" href="https://velora-beauty-iroy.netlify.app/" target="_blank" rel="noopener noreferrer"><span data-i18n="openDemo">معاينة المشروع</span><span>↗</span></a></div>
+        <div class="project-cover" style="--cover-a:#a66b80;--cover-b:#4d293e">
+          <span class="cover-mark">03 / BEAUTY</span>
+          <div class="cover-word">VELORA<small>YOUR DAILY RITUAL</small></div>
+        </div>
+        <div class="project-content">
+          <div class="project-top"><h3>VELORA</h3><span class="project-number">03</span></div>
+          <p data-i18n="veloraDesc">متجر تجريبي للجمال والعناية بالبشرة، يجمع بين عرض المنتجات وهوية بصرية ناعمة.</p>
+          <div class="tags"><span class="tag" data-i18n="tagBeauty">الجمال والعناية</span><span class="tag">Product UI</span><span class="tag">Responsive</span></div>
+          <a class="project-link" href="https://qamara931.github.io/velora-beauty/" target="_blank" rel="noopener noreferrer"><span data-i18n="openDemo">معاينة المشروع</span><span>↗</span></a>
+        </div>
       </article>
+
       <article class="project-card">
-        <div class="project-cover" style="--cover-a:#b9a17d;--cover-b:#514435"><span class="cover-mark">04 / HOSPITALITY</span><div class="cover-word">AURELIA<small>A PLACE TO PAUSE</small></div></div>
-        <div class="project-content"><div class="project-top"><h3>AURELIA</h3><span class="project-number">04</span></div><p data-i18n="aureliaDesc">موقع فندق بوتيكي يركز على الأجواء والصور وتقديم تجربة حجز واستكشاف واضحة.</p><div class="tags"><span class="tag" data-i18n="tagHotel">ضيافة وفنادق</span><span class="tag">Landing Page</span><span class="tag">UI Design</span></div><a class="project-link" href="https://aurelia-hotel-nqnb.netlify.app/" target="_blank" rel="noopener noreferrer"><span data-i18n="openDemo">معاينة المشروع</span><span>↗</span></a></div>
+        <div class="project-cover" style="--cover-a:#b9a17d;--cover-b:#514435">
+          <span class="cover-mark">04 / HOSPITALITY</span>
+          <div class="cover-word">AURELIA<small>A PLACE TO PAUSE</small></div>
+        </div>
+        <div class="project-content">
+          <div class="project-top"><h3>AURELIA</h3><span class="project-number">04</span></div>
+          <p data-i18n="aureliaDesc">موقع فندق بوتيكي يركز على الأجواء والصور وتقديم تجربة حجز واستكشاف واضحة.</p>
+          <div class="tags"><span class="tag" data-i18n="tagHotel">ضيافة وفنادق</span><span class="tag">Landing Page</span><span class="tag">UI Design</span></div>
+          <a class="project-link" href="https://qamara931.github.io/aurelia-hotel/" target="_blank" rel="noopener noreferrer"><span data-i18n="openDemo">معاينة المشروع</span><span>↗</span></a>
+        </div>
       </article>
+
       <article class="project-card">
-        <div class="project-cover" style="--cover-a:#7860bd;--cover-b:#26203d"><span class="cover-mark">05 / ANALYTICS</span><div class="cover-word">NEXORA<small>SEE THE BIGGER PICTURE</small></div></div>
-        <div class="project-content"><div class="project-top"><h3>NEXORA</h3><span class="project-number">05</span></div><p data-i18n="nexoraDesc">لوحة تحكم للأعمال تعرض مؤشرات وبيانات تجريبية ضمن واجهة منظمة تدعم العربية والإنجليزية.</p><div class="tags"><span class="tag" data-i18n="tagDashboard">لوحة تحكم</span><span class="tag">Analytics UI</span><span class="tag">RTL / LTR</span></div><a class="project-link" href="https://nexora-dashboard-wfis.netlify.app/" target="_blank" rel="noopener noreferrer"><span data-i18n="openDemo">معاينة المشروع</span><span>↗</span></a></div>
+        <div class="project-cover" style="--cover-a:#7860bd;--cover-b:#26203d">
+          <span class="cover-mark">05 / ANALYTICS</span>
+          <div class="cover-word">NEXORA<small>SEE THE BIGGER PICTURE</small></div>
+        </div>
+        <div class="project-content">
+          <div class="project-top"><h3>NEXORA</h3><span class="project-number">05</span></div>
+          <p data-i18n="nexoraDesc">لوحة تحكم للأعمال تعرض مؤشرات وبيانات تجريبية ضمن واجهة منظمة تدعم العربية والإنجليزية.</p>
+          <div class="tags"><span class="tag" data-i18n="tagDashboard">لوحة تحكم</span><span class="tag">Analytics UI</span><span class="tag">RTL / LTR</span></div>
+          <a class="project-link" href="https://qamara931.github.io/nexora-dashboard/" target="_blank" rel="noopener noreferrer"><span data-i18n="openDemo">معاينة المشروع</span><span>↗</span></a>
+        </div>
       </article>
+
     </div>
   </div>
 </section>
 
 <section id="services">
   <div class="container">
-    <div class="section-head"><div><span class="section-kicker" data-i18n="servicesKicker">ما الذي نقدّمه؟</span><h2 data-i18n="servicesTitle">حلول رقمية مصممة لهدفك</h2></div><p data-i18n="servicesIntro">نبدأ بفهم احتياج المشروع، ثم نختار الحل المناسب بدلًا من إضافة ميزات لا تخدم المستخدم.</p></div>
+    <div class="section-head">
+      <div><span class="section-kicker" data-i18n="servicesKicker">ما الذي نقدّمه؟</span><h2 data-i18n="servicesTitle">حلول رقمية مصممة لهدفك</h2></div>
+      <p data-i18n="servicesIntro">نبدأ بفهم احتياج المشروع، ثم نختار الحل المناسب بدلًا من إضافة ميزات لا تخدم المستخدم.</p>
+    </div>
     <div class="services-grid">
       <article class="service-card"><div class="service-icon">◈</div><h3 data-i18n="serviceWeb">مواقع تعريفية</h3><p data-i18n="serviceWebText">مواقع للشركات والمشاريع الشخصية والخدمات، بهوية واضحة وتجربة استخدام متجاوبة.</p></article>
       <article class="service-card"><div class="service-icon">▣</div><h3 data-i18n="serviceStore">متاجر إلكترونية</h3><p data-i18n="serviceStoreText">واجهات منتجات وسلة وطلبات، مع ربط قواعد البيانات أو خدمات الدفع عند توفر التكامل المناسب.</p></article>
@@ -106,7 +287,10 @@ section{padding:76px 0}.section-head{display:flex;align-items:end;justify-conten
 
 <section class="process" id="process">
   <div class="container">
-    <div class="section-head"><div><span class="section-kicker" data-i18n="processKicker">من الفكرة إلى الإطلاق</span><h2 data-i18n="processTitle">خطوات واضحة، دون تعقيد</h2></div><p data-i18n="processIntro">تواصل واضح وتوقعات متفق عليها قبل بدء التنفيذ.</p></div>
+    <div class="section-head">
+      <div><span class="section-kicker" data-i18n="processKicker">من الفكرة إلى الإطلاق</span><h2 data-i18n="processTitle">خطوات واضحة، دون تعقيد</h2></div>
+      <p data-i18n="processIntro">تواصل واضح وتوقعات متفق عليها قبل بدء التنفيذ.</p>
+    </div>
     <div class="process-grid">
       <article class="process-item"><b>01 — DISCOVER</b><h3 data-i18n="stepOne">نفهم احتياجك</h3><p data-i18n="stepOneText">نحدد الهدف والجمهور والميزات الأساسية ونطاق العمل.</p></article>
       <article class="process-item"><b>02 — DESIGN & BUILD</b><h3 data-i18n="stepTwo">نصمم ونطوّر</h3><p data-i18n="stepTwoText">نبني الواجهة ونراجع التجربة على الهاتف والكمبيوتر.</p></article>
@@ -117,45 +301,163 @@ section{padding:76px 0}.section-head{display:flex;align-items:end;justify-conten
 
 <section id="contact">
   <div class="container">
-    <div class="contact-box"><div><h2 data-i18n="contactTitle">عندك فكرة؟ لنحوّلها إلى مشروع.</h2><p data-i18n="contactText">أرسلي تفاصيل فكرتك أو نوع الموقع الذي تحتاجينه، وسنبدأ بتحديد النطاق والخطوات المناسبة.</p></div><a class="btn" href="https://www.instagram.com/qamra__digital/" target="_blank" rel="noopener noreferrer"><span data-i18n="contactButton">تواصل عبر إنستغرام</span> ↗</a></div>
+    <div class="contact-box">
+      <div><h2 data-i18n="contactTitle">عندك فكرة؟ لنحوّلها إلى مشروع.</h2><p data-i18n="contactText">أرسلي تفاصيل فكرتك أو نوع الموقع الذي تحتاجينه، وسنبدأ بتحديد النطاق والخطوات المناسبة.</p></div>
+      <a class="btn" href="https://www.instagram.com/qamra__digital/" target="_blank" rel="noopener noreferrer"><span data-i18n="contactButton">تواصل عبر إنستغرام</span> ↗</a>
+    </div>
   </div>
 </section>
 </main>
-<footer class="footer"><div class="container footer-inner"><a href="#home" class="footer-brand">☾ QAMRA DIGITAL</a><span data-i18n="footerText">تصميم وتطوير رقمي باهتمام بالتفاصيل.</span><span>© <span id="year"></span> QAMRA DIGITAL</span></div></footer>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <a href="#home" class="footer-brand">☾ QAMRA DIGITAL</a>
+    <span data-i18n="footerText">تصميم وتطوير رقمي باهتمام بالتفاصيل.</span>
+    <span>© <span id="year"></span> QAMRA DIGITAL</span>
+  </div>
+</footer>
+
 <script>
 const translations={
 ar:{
 navHome:"الرئيسية",navProjects:"المشاريع",navServices:"الخدمات",navProcess:"آلية العمل",navContact:"تواصل",startProject:"ابدأ مشروعك ↗",
-eyebrow:"استوديو رقمي مستقل",heroTitle:'نحوّل أفكارك إلى <span class="gradient-text">تجارب رقمية</span> تستحق أن تُرى.',heroText:"نصمم ونطوّر مواقع ومتاجر إلكترونية ولوحات تحكم تجمع بين الشكل المدروس، وسهولة الاستخدام، وتجربة تعمل على الهاتف والكمبيوتر.",viewWork:"استكشف أعمالنا ↓",talkToUs:"ناقشنا فكرتك ↗",statProjects:"مشاريع في المعرض",statLanguages:"لغتان للواجهة",statFocus:"هدف: تجربة أفضل",chipOne:"تصميم مدروس ✦",chipTwo:"تطوير مرن · سريع",
-portfolioKicker:"مختارات من أعمالنا",portfolioTitle:"مشاريع تحوّل الفكرة إلى تجربة",portfolioIntro:"نماذج عملية لمجالات مختلفة، صُممت لتوضيح أسلوبنا في بناء الواجهات وتجارب الاستخدام. افتح كل مشروع لمعاينة نسخته التجريبية.",
-noireDesc:"متجر إلكتروني بطابع أنيق، مع تجربة تصفح المنتجات وسلة مشتريات وتدفق طلبات تجريبي.",casaDesc:"واجهة متجر للأثاث والديكور، بتصميم تحريري هادئ يبرز المنتجات ويمنحها مساحة للتنفس.",veloraDesc:"متجر تجريبي للجمال والعناية بالبشرة، يجمع بين عرض المنتجات وهوية بصرية ناعمة.",aureliaDesc:"موقع فندق بوتيكي يركز على الأجواء والصور وتقديم تجربة حجز واستكشاف واضحة.",nexoraDesc:"لوحة تحكم للأعمال تعرض مؤشرات وبيانات تجريبية ضمن واجهة منظمة تدعم العربية والإنجليزية.",tagStore:"متجر إلكتروني",tagHome:"أثاث وديكور",tagBeauty:"الجمال والعناية",tagHotel:"ضيافة وفنادق",tagDashboard:"لوحة تحكم",openDemo:"معاينة المشروع",
-servicesKicker:"ما الذي نقدّمه؟",servicesTitle:"حلول رقمية مصممة لهدفك",servicesIntro:"نبدأ بفهم احتياج المشروع، ثم نختار الحل المناسب بدلًا من إضافة ميزات لا تخدم المستخدم.",serviceWeb:"مواقع تعريفية",serviceWebText:"مواقع للشركات والمشاريع الشخصية والخدمات، بهوية واضحة وتجربة استخدام متجاوبة.",serviceStore:"متاجر إلكترونية",serviceStoreText:"واجهات منتجات وسلة وطلبات، مع ربط قواعد البيانات أو خدمات الدفع عند توفر التكامل المناسب.",serviceDash:"لوحات تحكم",serviceDashText:"واجهات إدارية لمتابعة البيانات والطلبات والمؤشرات، حسب احتياجات المشروع.",
-processKicker:"من الفكرة إلى الإطلاق",processTitle:"خطوات واضحة، دون تعقيد",processIntro:"تواصل واضح وتوقعات متفق عليها قبل بدء التنفيذ.",stepOne:"نفهم احتياجك",stepOneText:"نحدد الهدف والجمهور والميزات الأساسية ونطاق العمل.",stepTwo:"نصمم ونطوّر",stepTwoText:"نبني الواجهة ونراجع التجربة على الهاتف والكمبيوتر.",stepThree:"نراجع ونسلّم",stepThreeText:"نختبر الوظائف المتفق عليها ونوضح طريقة الاستخدام والتسليم.",
-contactTitle:"عندك فكرة؟ لنحوّلها إلى مشروع.",contactText:"أرسلي تفاصيل فكرتك أو نوع الموقع الذي تحتاجينه، وسنبدأ بتحديد النطاق والخطوات المناسبة.",contactButton:"تواصل عبر إنستغرام",footerText:"تصميم وتطوير رقمي باهتمام بالتفاصيل."
+eyebrow:"استوديو رقمي مستقل",
+heroTitle:'نحوّل أفكارك إلى <span class="gradient-text">تجارب رقمية</span> تستحق أن تُرى.',
+heroText:"نصمم ونطوّر مواقع ومتاجر إلكترونية ولوحات تحكم تجمع بين الشكل المدروس، وسهولة الاستخدام، وتجربة تعمل على الهاتف والكمبيوتر.",
+viewWork:"استكشف أعمالنا ↓",talkToUs:"ناقشنا فكرتك ↗",
+statProjects:"مشاريع في المعرض",statLanguages:"لغتان للواجهة",statFocus:"هدف: تجربة أفضل",
+chipOne:"تصميم مدروس ✦",chipTwo:"تطوير مرن · سريع",
+portfolioKicker:"مختارات من أعمالنا",
+portfolioTitle:"مشاريع تحوّل الفكرة إلى تجربة",
+portfolioIntro:"نماذج عملية لمجالات مختلفة، صُممت لتوضيح أسلوبنا في بناء الواجهات وتجارب الاستخدام. افتح كل مشروع لمعاينة نسخته التجريبية.",
+noireDesc:"متجر إلكتروني بطابع أنيق، مع تجربة تصفح المنتجات وسلة مشتريات وتدفق طلبات تجريبي.",
+casaDesc:"واجهة متجر للأثاث والديكور، بتصميم تحريري هادئ يبرز المنتجات ويمنحها مساحة للتنفس.",
+veloraDesc:"متجر تجريبي للجمال والعناية بالبشرة، يجمع بين عرض المنتجات وهوية بصرية ناعمة.",
+aureliaDesc:"موقع فندق بوتيكي يركز على الأجواء والصور وتقديم تجربة حجز واستكشاف واضحة.",
+nexoraDesc:"لوحة تحكم للأعمال تعرض مؤشرات وبيانات تجريبية ضمن واجهة منظمة تدعم العربية والإنجليزية.",
+tagStore:"متجر إلكتروني",tagHome:"أثاث وديكور",tagBeauty:"الجمال والعناية",tagHotel:"ضيافة وفنادق",tagDashboard:"لوحة تحكم",openDemo:"معاينة المشروع",
+servicesKicker:"ما الذي نقدّمه؟",servicesTitle:"حلول رقمية مصممة لهدفك",
+servicesIntro:"نبدأ بفهم احتياج المشروع، ثم نختار الحل المناسب بدلًا من إضافة ميزات لا تخدم المستخدم.",
+serviceWeb:"مواقع تعريفية",
+serviceWebText:"مواقع للشركات والمشاريع الشخصية والخدمات، بهوية واضحة وتجربة استخدام متجاوبة.",
+serviceStore:"متاجر إلكترونية",
+serviceStoreText:"واجهات منتجات وسلة وطلبات، مع ربط قواعد البيانات أو خدمات الدفع عند توفر التكامل المناسب.",
+serviceDash:"لوحات تحكم",
+serviceDashText:"واجهات إدارية لمتابعة البيانات والطلبات والمؤشرات، حسب احتياجات المشروع.",
+processKicker:"من الفكرة إلى الإطلاق",
+processTitle:"خطوات واضحة، دون تعقيد",
+processIntro:"تواصل واضح وتوقعات متفق عليها قبل بدء التنفيذ.",
+stepOne:"نفهم احتياجك",
+stepOneText:"نحدد الهدف والجمهور والميزات الأساسية ونطاق العمل.",
+stepTwo:"نصمم ونطوّر",
+stepTwoText:"نبني الواجهة ونراجع التجربة على الهاتف والكمبيوتر.",
+stepThree:"نراجع ونسلّم",
+stepThreeText:"نختبر الوظائف المتفق عليها ونوضح طريقة الاستخدام والتسليم.",
+contactTitle:"عندك فكرة؟ لنحوّلها إلى مشروع.",
+contactText:"أرسلي تفاصيل فكرتك أو نوع الموقع الذي تحتاجينه، وسنبدأ بتحديد النطاق والخطوات المناسبة.",
+contactButton:"تواصل عبر إنستغرام",
+footerText:"تصميم وتطوير رقمي باهتمام بالتفاصيل."
 },
 en:{
 navHome:"Home",navProjects:"Projects",navServices:"Services",navProcess:"Our Process",navContact:"Contact",startProject:"Start a project ↗",
-eyebrow:"Independent digital studio",heroTitle:'We turn ideas into <span class="gradient-text">digital experiences</span> worth seeing.',heroText:"We design and build websites, online stores, and dashboards with thoughtful visuals, intuitive use, and responsive experiences across mobile and desktop.",viewWork:"Explore our work ↓",talkToUs:"Discuss your idea ↗",statProjects:"Projects showcased",statLanguages:"Interface languages",statFocus:"One goal: better UX",chipOne:"Thoughtful design ✦",chipTwo:"Flexible · fast build",
-portfolioKicker:"Selected work",portfolioTitle:"Projects that turn ideas into experiences",portfolioIntro:"Practical concepts across different fields, showcasing our approach to interfaces and user experience. Open a project to view its demo.",
-noireDesc:"A refined online store concept with product browsing, a shopping cart, and a demo order flow.",casaDesc:"A furniture and home decor storefront with a calm editorial layout that lets products breathe.",veloraDesc:"A beauty and skincare store concept pairing product presentation with a soft visual identity.",aureliaDesc:"A boutique hotel website focused on atmosphere, imagery, and a clear discovery experience.",nexoraDesc:"A business dashboard concept presenting sample metrics and data in an organized bilingual interface.",tagStore:"Online store",tagHome:"Furniture & decor",tagBeauty:"Beauty & skincare",tagHotel:"Hospitality",tagDashboard:"Dashboard",openDemo:"View live demo",
-servicesKicker:"What we do",servicesTitle:"Digital solutions built around your goals",servicesIntro:"We start by understanding the project, then choose useful features instead of adding complexity for its own sake.",serviceWeb:"Business websites",serviceWebText:"Websites for businesses, personal brands, and services with a clear identity and responsive experience.",serviceStore:"E-commerce stores",serviceStoreText:"Product pages, carts, and order flows, with database or payment integrations when the right service is available.",serviceDash:"Dashboards",serviceDashText:"Admin interfaces for tracking data, orders, and key indicators based on your workflow.",
-processKicker:"From idea to launch",processTitle:"Clear steps, no unnecessary complexity",processIntro:"Open communication and agreed expectations before development begins.",stepOne:"Understand the brief",stepOneText:"Define goals, audience, core features, and project scope.",stepTwo:"Design and build",stepTwoText:"Build the interface and review the experience on mobile and desktop.",stepThree:"Review and hand over",stepThreeText:"Test agreed functionality and explain usage and handover.",contactTitle:"Have an idea? Let’s make it a project.",contactText:"Share your idea or the type of website you need, and we’ll define a suitable scope and next steps.",contactButton:"Contact on Instagram",footerText:"Digital design and development, with attention to detail."
-}};
+eyebrow:"Independent digital studio",
+heroTitle:'We turn ideas into <span class="gradient-text">digital experiences</span> worth seeing.',
+heroText:"We design and build websites, online stores, and dashboards with thoughtful visuals, intuitive use, and responsive experiences across mobile and desktop.",
+viewWork:"Explore our work ↓",talkToUs:"Discuss your idea ↗",
+statProjects:"Projects showcased",statLanguages:"Interface languages",statFocus:"One goal: better UX",
+chipOne:"Thoughtful design ✦",chipTwo:"Flexible · fast build",
+portfolioKicker:"Selected work",
+portfolioTitle:"Projects that turn ideas into experiences",
+portfolioIntro:"Practical concepts across different fields, showcasing our approach to interfaces and user experience. Open a project to view its demo.",
+noireDesc:"A refined online store concept with product browsing, a shopping cart, and a demo order flow.",
+casaDesc:"A furniture and home decor storefront with a calm editorial layout that lets products breathe.",
+veloraDesc:"A beauty and skincare store concept pairing product presentation with a soft visual identity.",
+aureliaDesc:"A boutique hotel website focused on atmosphere, imagery, and a clear discovery experience.",
+nexoraDesc:"A business dashboard concept presenting sample metrics and data in an organized bilingual interface.",
+tagStore:"Online store",tagHome:"Furniture & decor",tagBeauty:"Beauty & skincare",tagHotel:"Hospitality",tagDashboard:"Dashboard",openDemo:"View live demo",
+servicesKicker:"What we do",servicesTitle:"Digital solutions built around your goals",
+servicesIntro:"We start by understanding the project, then choose useful features instead of adding complexity for its own sake.",
+serviceWeb:"Business websites",
+serviceWebText:"Websites for businesses, personal brands, and services with a clear identity and responsive experience.",
+serviceStore:"E-commerce stores",
+serviceStoreText:"Product pages, carts, and order flows, with database or payment integrations when the right service is available.",
+serviceDash:"Dashboards",
+serviceDashText:"Admin interfaces for tracking data, orders, and key indicators based on your workflow.",
+processKicker:"From idea to launch",
+processTitle:"Clear steps, no unnecessary complexity",
+processIntro:"Open communication and agreed expectations before development begins.",
+stepOne:"Understand the brief",
+stepOneText:"Define goals, audience, core features, and project scope.",
+stepTwo:"Design and build",
+stepTwoText:"Build the interface and review the experience on mobile and desktop.",
+stepThree:"Review and hand over",
+stepThreeText:"Test agreed functionality and explain usage and handover.",
+contactTitle:"Have an idea? Let’s make it a project.",
+contactText:"Share your idea or the type of website you need, and we’ll define a suitable scope and next steps.",
+contactButton:"Contact on Instagram",
+footerText:"Digital design and development, with attention to detail."
+}
+};
+
 let lang="ar";
-const langBtn=document.getElementById("langBtn"),themeBtn=document.getElementById("themeBtn"),menuBtn=document.getElementById("menuBtn"),navLinks=document.getElementById("navLinks");
+const langBtn=document.getElementById("langBtn"),
+themeBtn=document.getElementById("themeBtn"),
+menuBtn=document.getElementById("menuBtn"),
+navLinks=document.getElementById("navLinks");
+
 function applyLanguage(next){
- lang=next;document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.body.classList.toggle("en",lang==="en");
- document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key]!==undefined)el.innerHTML=translations[lang][key]});
- langBtn.textContent=lang==="ar"?"EN":"عربي";langBtn.setAttribute("aria-label",lang==="ar"?"Switch to English":"التبديل إلى العربية");
+ lang=next;
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ document.body.classList.toggle("en",lang==="en");
+
+ document.querySelectorAll("[data-i18n]").forEach(el=>{
+  const key=el.dataset.i18n;
+  if(translations[lang][key]!==undefined){
+   el.innerHTML=translations[lang][key];
+  }
+ });
+
+ langBtn.textContent=lang==="ar"?"EN":"عربي";
+ langBtn.setAttribute("aria-label",lang==="ar"?"Switch to English":"التبديل إلى العربية");
  document.title=lang==="ar"?"QAMRA DIGITAL | نصنع حضورك الرقمي":"QAMRA DIGITAL | Digital experiences, thoughtfully built";
+
  try{localStorage.setItem("qamra-lang",lang)}catch(e){}
 }
+
 langBtn.addEventListener("click",()=>applyLanguage(lang==="ar"?"en":"ar"));
-function applyTheme(dark){document.body.classList.toggle("dark",dark);themeBtn.textContent=dark?"☀":"☾";themeBtn.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");try{localStorage.setItem("qamra-theme",dark?"dark":"light")}catch(e){}}
+
+function applyTheme(dark){
+ document.body.classList.toggle("dark",dark);
+ themeBtn.textContent=dark?"☀":"☾";
+ themeBtn.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");
+ try{localStorage.setItem("qamra-theme",dark?"dark":"light")}catch(e){}
+}
+
 themeBtn.addEventListener("click",()=>applyTheme(!document.body.classList.contains("dark")));
-menuBtn.addEventListener("click",()=>{const open=navLinks.classList.toggle("open");menuBtn.setAttribute("aria-expanded",String(open));menuBtn.textContent=open?"×":"☰"});
-navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{navLinks.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");menuBtn.textContent="☰"}));
-try{const savedLang=localStorage.getItem("qamra-lang");if(savedLang==="en")applyLanguage("en");const savedTheme=localStorage.getItem("qamra-theme");applyTheme(savedTheme==="dark")}catch(e){applyTheme(false)}
+
+menuBtn.addEventListener("click",()=>{
+ const open=navLinks.classList.toggle("open");
+ menuBtn.setAttribute("aria-expanded",String(open));
+ menuBtn.textContent=open?"×":"☰";
+});
+
+navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
+ navLinks.classList.remove("open");
+ menuBtn.setAttribute("aria-expanded","false");
+ menuBtn.textContent="☰";
+}));
+
+try{
+ const savedLang=localStorage.getItem("qamra-lang");
+ if(savedLang==="en")applyLanguage("en");
+
+ const savedTheme=localStorage.getItem("qamra-theme");
+ applyTheme(savedTheme==="dark");
+}catch(e){
+ applyTheme(false);
+}
+
 document.getElementById("year").textContent=new Date().getFullYear();
 </script>
 </body>
