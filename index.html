@@ -334,7 +334,7 @@ section{padding:58px 0}
     <div class="contact-box">
       <div><h2 data-i18n="contactTitle">عندك فكرة؟ لنحوّلها إلى مشروع.</h2><p data-i18n="contactText">أرسلي تفاصيل فكرتك أو نوع الموقع الذي تحتاجينه، وسنبدأ بتحديد النطاق والخطوات المناسبة.</p></div>
       <div class="contact-actions">
-        <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=qamaramoon2%40gmail.com&amp;su=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20QAMRA%20DIGITAL" target="_blank" rel="noopener noreferrer"><span data-i18n="gmailButton">راسلنا عبر Gmail</span> ↗</a>
+        <a class="btn" id="gmailBtn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=qamaramoon2%40gmail.com&amp;su=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20QAMRA%20DIGITAL" target="_blank" rel="noopener noreferrer"><span data-i18n="gmailButton">راسلنا عبر Gmail</span> ↗</a>
         <a class="btn" href="https://www.instagram.com/qamra__digital/" target="_blank" rel="noopener noreferrer"><span data-i18n="contactButton">تواصل عبر إنستغرام</span> ↗</a>
         <a class="mail-alt" href="mailto:qamaramoon2@gmail.com?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20QAMRA%20DIGITAL" data-i18n="mailAlt">أو أرسل من تطبيق بريد آخر</a>
       </div>
@@ -505,6 +505,18 @@ try{
 }
 
 document.getElementById("year").textContent=new Date().getFullYear();
+
+// على التلفون: رابط Gmail الخاص بالمتصفح لا يفتح شاشة الكتابة، فنستبدله
+const gmailBtn=document.getElementById("gmailBtn"),ua=navigator.userAgent;
+const isAndroid=/Android/i.test(ua);
+const isIOS=/iPhone|iPad|iPod/i.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+if(isAndroid||isIOS){
+ const mailLink=document.querySelector(".mail-alt").getAttribute("href");
+ gmailBtn.href=isAndroid
+  ?"intent:"+mailLink.slice("mailto:".length)+"#Intent;scheme=mailto;package=com.google.android.gm;end"
+  :mailLink;
+ gmailBtn.removeAttribute("target");
+}
 </script>
 </body>
 </html>
